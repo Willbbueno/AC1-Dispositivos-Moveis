@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textViewMensagem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bem vindo à Biblioteca Fácil!"
+        android:textSize="18sp"
+        android:textColor="#FF0000"
+        android:textStyle="bold"
+        android:fontFamily="serif"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="32dp"/>
+
+    <TextView
+        android:id="@+id/textoInsereLivro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Insira um novo livro:"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewMensagem"
+        android:layout_marginTop="32dp" />
+
+    <TextView
+        android:id="@+id/inserirTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Título:"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textoInsereLivro"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/nomeDoTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Nome do Título"
+        android:inputType="text"
+        app:layout_constraintTop_toTopOf="@+id/inserirTitulo"
+        app:layout_constraintBottom_toBottomOf="@+id/inserirTitulo"
+        app:layout_constraintStart_toEndOf="@+id/inserirTitulo"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp" />
+
+    <TextView
+        android:id="@+id/inserirAutor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Autor:"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/inserirTitulo"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/nomeDoAutor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Nome do Autor"
+        android:inputType="text"
+        app:layout_constraintTop_toTopOf="@+id/inserirAutor"
+        app:layout_constraintBottom_toBottomOf="@+id/inserirAutor"
+        app:layout_constraintStart_toEndOf="@+id/inserirAutor"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp" />
+
+    <TextView
+        android:id="@+id/inserirDescricao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Descrição:"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/inserirAutor"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/descricao"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Descrição do Livro"
+        android:inputType="text"
+        app:layout_constraintTop_toTopOf="@+id/inserirDescricao"
+        app:layout_constraintBottom_toBottomOf="@+id/inserirDescricao"
+        app:layout_constraintStart_toEndOf="@+id/inserirDescricao"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp" />
+
+    <Button
+        android:id="@+id/buttonSalvar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Salvar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/inserirDescricao"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/textoMudaPaginaLivrosCadastrados"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Veja seus livros cadastrados:"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonSalvar"
+        android:layout_marginTop="56dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@+id/textoMudaPaginaLivrosCadastrados"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:id="@+id/containerLivros"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+    <Button
+        android:id="@+id/botaoVerLivros"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Clique aqui"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textoMudaPaginaLivrosCadastrados"
+        android:layout_marginTop="24dp"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
